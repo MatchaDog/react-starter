@@ -50,7 +50,8 @@
         "noGlobalAssign": "error",
         "noPrototypeBuiltins": "error",
         "noSparseArray": "error",
-        "useAwait": "error",
+        "useAwait": "warn",
+        "useIterableCallbackReturn": "warn",
         "noExplicitAny": "warn"
       }
     }
